@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://safeerahmadawan572-beep.github.io/alawan-store/sitemap.xml
